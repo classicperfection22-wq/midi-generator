@@ -1,0 +1,54 @@
+MIDI GENERATOR - SOFTWARE LICENSE AGREEMENT
+
+Version 1.0.0
+Effective Date: March 2, 2026
+
+TERMS AND CONDITIONS
+
+1. GRANT OF LICENSE
+This software grants you a non-exclusive, non-transferable license to use this application according to the terms of this agreement.
+
+2. LICENSE OPTIONS
+
+   a) TRIAL LICENSE (FREE)
+      - Duration: 30 days from first use
+      - Restrictions: Limited to trial features
+      - Rights: Full feature access during trial period
+      - Renewal: Requires paid license activation
+
+   b) PERMANENT LICENSE (PAID)
+      - One-time purchase
+      - Perpetual use rights
+      - All features included
+      - Includes 1 year of updates
+      - Email support included
+
+3. RESTRICTIONS
+You may not:
+- Reverse engineer, decompile, or attempt to discover source code
+- Modify, redistribute, or sell this software
+- Remove or obscure any proprietary notices
+- Use this software for illegal purposes
+- Create derivative works without written permission
+
+4. WARRANTY DISCLAIMER
+THIS SOFTWARE IS PROVIDED "AS-IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+WE EXPRESSLY DISCLAIM ALL WARRANTIES INCLUDING FITNESS FOR A PARTICULAR PURPOSE.
+
+5. LIMITATION OF LIABILITY
+IN NO EVENT SHALL WE BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, OR
+CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN CONNECTION WITH THIS SOFTWARE.
+
+6. TERMINATION
+This license terminates immediately upon violation of these terms.
+Upon termination, you must cease all use and delete the software.
+
+7. SUPPORT AND UPDATES
+- Paid licenses: Email support for 1 year
+- Trial licenses: Community support only
+- Updates: Available free for 1 year from purchase
+
+8. CONTACT
+For licensing questions or support: support@yourcompany.com
+
+By installing this software, you agree to these terms and conditions.
